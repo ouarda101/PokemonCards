@@ -1,0 +1,153 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", cursive; 
+    image-rendering: pixelated; 
+}
+body {
+    background-color: #ecd8d9; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.container {
+    width: 350px;
+    position: relative; 
+}
+#card {
+    position: relative;
+    width: 100%;
+    padding: 30px 20px;
+    background-color: #44475a;
+    border: 4px solid #264253; 
+    box-shadow: 8px 8px 0px #363b81; 
+    border-radius: 0; 
+    color: #bd93f9; 
+    text-shadow: 2px 2px #363b81; 
+}
+#card img {
+    display: block;
+    width: 180px;
+    max-height: 200px;
+    position: relative;
+    margin: 20px auto;
+    
+}
+.hp {
+    width: 80px;
+    /* background-color: #50fa7b; */
+    color: #50fa7b; 
+    text-align: center;
+    padding: 8px 0;
+    border-radius: 0; 
+    margin-left: auto;
+    font-weight: 700; 
+    /* border: 2px solid #f1fa8c;  */
+    /* box-shadow: 3px 3px 0px #6272a4;  */
+}
+.poke-name {
+    text-align: center;
+    font-weight: 700; 
+    font-size: 1.8em;
+    color: #bd93f9; 
+    margin-top: 15px;
+    margin-bottom: 10px;
+    letter-spacing: 1px; 
+}
+.types {
+    display: flex;
+    justify-content: center; 
+    gap: 10px; 
+    margin: 20px 0 40px 0;
+    flex-wrap: wrap; 
+}
+.hp span,
+.types span {
+    font-size: 1.2em; 
+    letter-spacing: 0.2px;
+    font-weight: 300;
+}
+.types span {
+    padding: 5px 15px;
+    border-radius: 0; 
+    color: #363b81; 
+    border: 2px solid #f1fa8c; 
+    box-shadow: 2px 2px 0px #6272a4; 
+}
+
+.type-grass { background-color: #50fa7b; } 
+.type-fire { background-color: #ff5555; } 
+.type-water { background-color: #8be9fd; } 
+.type-electric { background-color: #f1fa8c; } 
+.type-poison { background-color: #bd93f9; } 
+.type-normal { background-color: #a0aec0; } 
+.type-flying { background-color: #ff79c6; } 
+.type-bug { background-color: #ffb86c; } 
+.type-rock { background-color: #bf8b67; } 
+.type-ground { background-color: #d0b88c; } 
+.type-psychic { background-color: #ff79c6; } 
+.type-fighting { background-color: #f08080; } 
+.type-ghost { background-color: #6a5acd; } 
+.type-ice { background-color: #81e6d9; } 
+.type-dragon { background-color: #7a7a7a; } 
+.type-steel { background-color: #b0c4de; } 
+.type-dark { background-color: #36454F; } 
+.type-fairy { background-color: #ffc0cb; } 
+
+
+.stats {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px 0;
+    border-top: 1px dashed #6272a4; 
+    border-bottom: 1px dashed #6272a4; 
+}
+.stat-item {
+    flex: 1;
+    padding: 10px;
+}
+.stats p {
+   
+    color: #bd93f9;
+    font-size: 1em;
+    font-weight: 700;
+    text-shadow: 1px 1px #282c34;
+    padding: 5px;
+    
+}
+.stats span {
+    display: block;
+    font-size: 0.7em;
+    color: #bd93f9; 
+    margin-top: 5px;
+    text-shadow: none;
+}
+#btn {
+    display: block;
+    padding: 15px 40px; 
+    font-size: 2em; 
+    background-color: #bd93f9;
+    color: #282c34; 
+    position: relative;
+    margin: 30px auto;
+    border: 3px solid #f1fa8c; 
+    border-radius: 0; 
+    box-shadow: 5px 5px 0px #6272a4; 
+    cursor: pointer;
+    transition: all 0.1s linear;
+}
+#btn:hover {
+    background-color: #a07cd6; 
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0px #6272a4;
+}
+#btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0px #6272a4;
+}
